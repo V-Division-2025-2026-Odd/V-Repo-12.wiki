@@ -6,7 +6,6 @@ MORPHOLOGICAL CHART:
 
 ![PHOTO-2025-11-07-14-51-27](https://github.com/user-attachments/assets/efcbf38b-98d3-44ba-b2e8-329b213a244d)
 
-CONCEPT DESIGN:
 
 <h2>CONCEPT DESIGN</h2>
 
